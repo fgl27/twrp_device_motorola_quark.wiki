@@ -71,15 +71,6 @@ V 3.0.2-0_MOD_02
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page12#post67040513)
 
 ===================
-V 3.0.2-0_MOD_02
-====================
-* May-26-2016
-* Fix decryption of custom ROM's
-* Enable Logcat/LogD
-* General improves
-* [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page12#post67040513)
-
-===================
 V 3.0.2-0_MOD_01
 ====================
 * May-16-2016
