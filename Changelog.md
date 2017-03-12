@@ -1,4 +1,19 @@
 ===================
+V 3.1.0-0
+====================
+* March-12-2017
+* All the previously TWRP Mod
+* Kernel Improves
+* Latest updates and bugs Fix to the date of TWRP
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page25#post71396382)
+
+===================
+V 3.1.0-0
+====================
+* March-10-2017
+* [TWRP 3.0.2-0 Official released](https://twrp.me/site/update/2017/03/10/twrp-3.1.0-0-released.html)
+
+===================
 V 3.0.3-0-Mod_03
 ====================
 * Feb-17-2017
