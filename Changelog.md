@@ -1,4 +1,8 @@
 ===================
+[XDA Support thread](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post62363429#post62363429)
+====================
+
+===================
 V 3.1.0-0_Mod_01
 ====================
 * March-12-2017
