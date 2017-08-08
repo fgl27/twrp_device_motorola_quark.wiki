@@ -53,7 +53,6 @@ V 3.0.2-0_MOD_04
 * Build with the latest TWRP updates.
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page17#post68888796)
 
-===================
 V 3.0.2-0_MOD_03
 ====================
 * Augu-08-2016
