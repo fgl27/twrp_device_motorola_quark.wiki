@@ -1,6 +1,14 @@
 [XDA Support thread](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post62363429#post62363429)
 ====================
 
+V 3.1.1-mod_01
+====================
+* August-08-2017
+* All the previously TWRP Mod
+* Kernel Improves
+* Latest updates and bugs Fix to the date of TWRP
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page27#post73330039)
+
 V 3.1.0-0_Mod_01
 ====================
 * March-12-2017
@@ -9,13 +17,11 @@ V 3.1.0-0_Mod_01
 * Latest updates and bugs Fix to the date of TWRP
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page25#post71396382)
 
-===================
 V 3.1.0-0
 ====================
 * March-10-2017
 * [TWRP 3.0.2-0 Official released](https://twrp.me/site/update/2017/03/10/twrp-3.1.0-0-released.html)
 
-===================
 V 3.0.3-0-Mod_03
 ====================
 * Feb-17-2017
@@ -32,7 +38,6 @@ V 3.0.3-0-Mod_02
  * Included the latest TWRP updates to this date * Kernel Improves * Latest updates and bugs Fix to the date of TWRP
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page23#post70687950)
 
-===================
 V 3.0.3-0-Mod_01
 ====================
 * Jan-12-2017
@@ -41,7 +46,6 @@ V 3.0.3-0-Mod_01
 * Add the Fix for recent change in AOSP Nougat that causes a bootloop to TWRP when the users try's to Factory Reset via Android
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page22#post70525367)
 
-===================
 V 3.0.2-0_MOD_04
 ====================
 * Sep-27-2016
@@ -59,7 +63,6 @@ V 3.0.2-0_MOD_03
 * Included the latest TWRP updates to this date
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page15#post68102703)
 
-===================
 V 3.0.2-0_MOD_02
 ====================
 * May-26-2016
@@ -68,14 +71,12 @@ V 3.0.2-0_MOD_02
 * General improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page12#post67040513)
 
-===================
 V 3.0.2-0_MOD_01
 ====================
 * May-16-2016
 * Improve backup/restore speed
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post66877208#post66877208)
 
-===================
 V 3.0.2-0_MOD
 ====================
 * May-14-2016
@@ -94,49 +95,41 @@ V 3.0.2-0_MOD
 * Included all lates changes of TWRP source
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post66854867#post66854867)
 
-===================
 V 3.0.2-0
 ====================
 * Apr-05-2016
 * [TWRP 3.0.2-0 Official released](https://twrp.me/site/update/2016/04/05/twrp-3.0.2-0-released.html)
 
-===================
 V 3.0.1-0
 ====================
 * Apr-01-2016
 * [TWRP 3.0.1-0 Official released](https://twrp.me/site/update/2016/04/01/twrp-3.0.1-0-released.html)
 
-===================
 V 3.0.0-0
 ====================
 * Feb-06-2016
 * [TWRP 3.0.0-0 Official released](https://twrp.me/site/update/2016/02/05/twrp-3.0.0-0-released.html)
 
-===================
 V 2.8.7.0
 ====================
 * Sep-15-2015
 * TWRP is Official for Quark, no changes from version 2015-08-31, just official support
 
-===================
 V 2.8.7.0
 ====================
 * Aug-18-2015
 * compile a new TWRP using omnirom source, this add full encryption support and made the recovery image slimmer.
 
-===================
 V 2.8.7.0
 ====================
 * Aug-18-2015
 * Change the way recovery wipe/format EXT4 partition disabling secure erase.
 
-===================
 V 2.8.7.0
 ====================
 * Aug-18-2015
 * Change the way recovery wipe/format EXT4 partition disabling secure erase.
 
-===================
 V 2.8.7.0
 ====================
 * Aug-02-2015
