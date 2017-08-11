@@ -1,6 +1,13 @@
 [XDA Support thread](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post62363429#post62363429)
 ====================
 
+V 3.1.1-mod_02
+====================
+* August-11-2017
+* All the previously TWRP Mod
+* Improve USB-OTG detection on TWRP bootup (this problem was only on last version 3.1.1-Mod_01)
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page27#post73365827)
+
 V 3.1.1-mod_01
 ====================
 * August-08-2017
