@@ -38,7 +38,6 @@ V 3.0.3-0-Mod_03
 * Most notable is the fix for Nougat Setting configurations be lost after the wipe of cache or a restore of the ROM Data, only new backups made on the latest MOD TWRP will have this featuring.
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page24#post71076654)
 
-===================
 V 3.0.3-0-Mod_02
 ====================
 * Jan-23-2017
