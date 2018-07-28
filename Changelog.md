@@ -1,6 +1,14 @@
 [XDA Support thread](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post62363429#post62363429)
 ====================
 
+V 3.2.3-mod_01
+====================
+* Jully-28-2018
+* First released of Oreo MOD TWRP build on Oreo source
+* All the previously TWRP Mod
+* General kernel improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page28#post77191585)
+
 V 3.1.1-mod_02
 ====================
 * August-11-2017
