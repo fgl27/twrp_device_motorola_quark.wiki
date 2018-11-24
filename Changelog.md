@@ -4,7 +4,7 @@
 V 3.2.3-mod_04
 ====================
 * November-24-2018
-* Use Motorola mkfs.f2fs to support -r options ()
+* Use Motorola mkfs.f2fs to support -r options (reserved_bytes)
 * All the previously TWRP Mod
 * General kernel improves
 * [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page31#post78248403)
