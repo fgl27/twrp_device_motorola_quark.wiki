@@ -1,9 +1,21 @@
 [XDA Support thread](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post62363429#post62363429)
 ====================
 
+V 3.2.3-mod_04
+====================
+* November-24-2018
+* Use Motorola mkfs.f2fs to support -r options ()
+* All the previously TWRP Mod
+* General kernel improves
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page31#post78248403)
+
+V 3.2.3-mod_02 and 3
+====================
+* Test builds
+
 V 3.2.3-mod_01
 ====================
-* Jully-28-2018
+* July-28-2018
 * First released of Oreo MOD TWRP build on Oreo source
 * All the previously TWRP Mod
 * General kernel improves
