@@ -1,6 +1,15 @@
 [XDA Support thread](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/post62363429#post62363429)
 ====================
 
+V 3.3.1-mod_01
+====================
+* January-22-2020
+* All the previously TWRP Mod
+* General kernel improves
+* [TWRP 3.3.1-0 Released](https://twrp.me/site/update/2019/04/15/twrp-3.3.0-1-released.html)
+* [TWRP 3.3.0-0 Released](https://twrp.me/site/update/2019/04/15/twrp-3.3.0-0-released.html)
+* [XDA-Post](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/page33#post81560263)
+
 V 3.2.3-mod_04
 ====================
 * November-24-2018
